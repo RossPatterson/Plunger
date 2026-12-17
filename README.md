@@ -109,6 +109,16 @@ RECFM F and LRECL 80.
    VMARC UNPACK PLUNGER VMARC fm PLUNGER MODULE fm (OLDDATE
    ```
 
+1. Optionally extract the `PIPE MODULE` file from the `PLUNGER VMARC` package.
+   This command reminds you to PLUNGER ENABLE if you try to run a Pipelines
+   program without having done so, and returns -3.  To do so:
+   ```
+   VMARC UNPACK PLUNGER VMARC fm PIPE MODULE fm (OLDDATE
+   ```
+
+1. Optionally deploy the `PLUNGER`, `PIPE`, and `PIPELINE MODULE` files to
+   a disk where users can run them (_e.g._, the Y-disk).
+
 1. Optionally see the
 [Pipelines documentation note](#pipelines-documentation) below about
 documentation.

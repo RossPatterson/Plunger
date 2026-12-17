@@ -1,5 +1,6 @@
 Plunger Change LOG
 ==================
+      - Add PLUPIP ASSEMBLE to warn if PIPE invoked when PLUNGER disabled.
       - Formalize conditional functions.
       - Formalize conditional ZAPs.
       - Build with debugging.

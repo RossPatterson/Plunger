@@ -1,0 +1,10 @@
+PLUPIP   START X'E000'
+         USING *,R12
+         LR    R11,R14
+         LINEDIT TEXT='PLUPIP028E PLUNGER is not enabled.  To use PIPE,*
+               run PLUNGER ENABLE first',                              *
+               DISP=ERRMSG
+         L     R15,=F'-3'
+         BR    R11
+         REGEQU ,
+         END   ,
