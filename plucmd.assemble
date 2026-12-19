@@ -49,7 +49,7 @@ CMDDBNXL DS    0H
          ICM   R10,B'1111',NUCPLUPT  Got a PRMSECT?
          BNZ   *+8            Yes, skip.
          BAL   R14,PRMFREE    No, got make one.
-         CLC   16(8,R3),=8X'FF'  Just "DEBUGNXLNXL"?
+         CLC   16(8,R3),=8X'FF'  Just "DEBUGNXL"?
          BE    DNXSHOW        Yes, show current state.
          LA    R4,24(,R3)
          CLC   0(8,R4),=8X'FF'  "DEBUGNXL something somethingelse"?

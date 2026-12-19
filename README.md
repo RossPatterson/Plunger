@@ -161,7 +161,10 @@ machines to use _Pipelines_.
 `PLUNGER MODULE` is a small self-loading nucleus extension.  It sets itself up
 in memory the first time a `PLUNGER` command is issued.
 
-* `PLUNGER DEBUG [ON|OFF]` - display and possibly change the debugging status.
+* `PLUNGER DEBUG [ON|OFF]` - display and possibly change the debugging status
+  for `PLUNGER`.
+* `PLUNGER DEBUGNXL [ON|OFF]` - display and possibly change the debugging
+  status for the `NUCXLOAD` program that is embedded in `PLUNGER`.
 * `PLUNGER DISABLE` - disable all the services and unload _CMS Pipelines_ from
 memory.
 * `PLUNGER ENABLE` - enable all the services and load and initialize _CMS

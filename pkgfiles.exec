@@ -4,6 +4,7 @@
  &1 &2 PLUMAI   ASSEMBLE A &3 &4 &5 &6 &7 &8 &9 &10
  &1 &2 PLUNXB   ASSEMBLE A &3 &4 &5 &6 &7 &8 &9 &10
  &1 &2 PLUNXE   ASSEMBLE A &3 &4 &5 &6 &7 &8 &9 &10
+ &1 &2 PLUPIP   ASSEMBLE A &3 &4 &5 &6 &7 &8 &9 &10
  &1 &2 PLUZAP   ASSEMBLE A &3 &4 &5 &6 &7 &8 &9 &10
  &1 &2 RPSNXL   ASSEMBLE A &3 &4 &5 &6 &7 &8 &9 &10
  &1 &2 RPSWRS   ASSEMBLE A &3 &4 &5 &6 &7 &8 &9 &10
@@ -23,6 +24,7 @@
 *      PLUMAI   LISTING  A
 *      PLUNXB   LISTING  A
 *      PLUNXE   LISTING  A
+*      PLUPIP   LISTING  A
 *      PLUZAP   LISTING  A
 *      RPSNXL   LISTING  A
 *      RPSWRS   LISTING  A
@@ -44,6 +46,7 @@
  &1 &2 PLUNGER  MEMO     A &3 &4 &5 &6 &7 &8 &9 &10
  &1 &2 UNLICENS MEMO     A &3 &4 &5 &6 &7 &8 &9 &10
 *      PLUNGER  MESSAGES A
+ &1 &2 PIPE     MODULE   A &3 &4 &5 &6 &7 &8 &9 &10
  &1 &2 PLUNGER  MODULE   A &3 &4 &5 &6 &7 &8 &9 &10
 *      MKDOC    REXX     A
  &1 &2 NOTEST   REXXUNIT A &3 &4 &5 &6 &7 &8 &9 &10
@@ -62,7 +65,8 @@
 *      PLUMAI   TEXT     A
 *      PLUNXB   TEXT     A
 *      PLUNXE   TEXT     A
+*      PLUPIP   TEXT     A
 *      PLUZAP   TEXT     A
 *      RPSNXL   TEXT     A
  &1 &2 WITHSTEM TEXT     A &3 &4 &5 &6 &7 &8 &9 &10
-* ... AUX and UPDATE files go here ...
+* ... AUX and UPDATE files are added here during the build ...

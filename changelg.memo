@@ -1,5 +1,6 @@
 Plunger Change LOG
 ==================
+      - Pre-release cleanups.
       - More tests.
       - Add PLUPIP ASSEMBLE to warn if PIPE invoked when PLUNGER disabled.
       - Formalize conditional functions.
