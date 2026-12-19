@@ -1,20 +1,29 @@
 /* Unit tests for SPECS stage. */
- 
+
 TestSetup:
- 
+
    /* Reset PLUNGER to clean state. */
    Call NoError 'NUCEXT PLUNGER'
    If RC = 0 then Call NoError 'NUCXDROP PLUNGER'
    'PLUNGER ENABLE'
    Return
- 
+
 TestTeardown:
    Call NoError 'NUCEXT PLUNGER'
    If RC = 0 then Call NoError 'NUCXDROP PLUNGER'  /* Reset to clean state. */
    Return
- 
-TestSpecsSimple:
+
+TestSpecsSimple1:
    'pipe literal asdf | spec />>>/ 1 1-* nw | var OUTPUT'
    Call AssertIdentical '>>> asdf ', Output
    Return
- 
+
+TestSpecsSimple2:
+   'pipe cms LISTFILE | stem Expected.'
+   Do I = 1 to Expected.0
+      Expected.I = '!!!' Expected.I
+   End
+   'pipe cms LISTFILE | spec /!!!/ 1 1-* nw | stem Output.'
+   Call AssertStemIdentical 'Expected.', 'Output.'
+   Return
+
